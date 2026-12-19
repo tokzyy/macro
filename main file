@@ -1,0 +1,24 @@
+#Requires AutoHotkey v2.0
+#SingleInstance Force
+
+macroPaused := false
+
+V::{
+    global macroPaused
+
+    if macroPaused
+        return
+
+    SendEvent "l"
+    Sleep 100
+    SendEvent "3"
+    Sleep 25
+    SendEvent "3"
+}
+
+F2::{
+    global macroPaused
+    macroPaused := !macroPaused
+}
+
+F10::ExitApp
